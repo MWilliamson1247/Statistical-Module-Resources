@@ -11,3 +11,8 @@ Beyond General Linear Models
   - Summary: exploring ways to model non-linear relationships
   - Code: Non-Linear Modles.R
   - Dataset: non_linear_dataset.csv
+
+Science Spotlight
+Extinct Reptile Clades
+  - Summary: overview of extinct reptile clades
+  - File: PDF of slides with clickable links to all paleoart  
